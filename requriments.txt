@@ -1,0 +1,6 @@
+streamlit
+pandas
+streamlit-autorefresh
+streamlit-mic-recorder
+reportlab
+openpyxl
